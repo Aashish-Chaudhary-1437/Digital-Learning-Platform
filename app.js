@@ -1,6 +1,10 @@
 const track = document.querySelector(".resource-track");
-const nextBtn = document.querySelectorAll(".anima")[1];
-const prevBtn = document.querySelectorAll(".anima")[0];
+const buttons = document.querySelectorAll(".anima");
+const nextBtn = buttons[1];
+const prevBtn = buttons[0];
+
+if (!track || !nextBtn || !prevBtn) {
+} else {
 
 let index = 0;
 
@@ -39,5 +43,9 @@ prevBtn.addEventListener("click", () => {
 });
 
 window.addEventListener("resize", () => {
+    const totalItems = track.children.length;
+    const maxIndex = Math.max(0, totalItems - getVisibleCards());
+    index = Math.min(index, maxIndex);
     updateSlider();
 });
+}

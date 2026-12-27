@@ -33,6 +33,80 @@ main {
     border-radius: 1rem;
 }
 
+@media (max-width: 900px) {
+    main {
+        min-height: auto;
+        height: auto;
+        padding: 20px;
+    }
+
+    .about,
+    .about-me,
+    .details {
+        width: 100%;
+    }
+
+    .about-me {
+        align-items: center;
+        align-self: center;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        gap: 16px;
+        padding: 12px;
+    }
+
+    .about,
+    .about-me {
+        width: 100%;
+        padding: 16px;
+        border: 1px solid rgba(191, 219, 254, 0.35);
+        align-self: center;
+    }
+
+    .about-me {
+        flex-direction: column;
+    }
+
+    .image,
+    .details {
+        width: 100%;
+    }
+
+    .image {
+        min-height: 220px;
+        display: grid;
+        place-items: center;
+        border: 1px solid rgba(191, 219, 254, 0.35);
+        border-radius: 1rem;
+        background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(167, 139, 250, 0.22));
+    }
+
+    .image img {
+        display: none;
+    }
+
+    .image::before {
+        content: "AC";
+        font-size: 4rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        color: white;
+    }
+
+    .details h2,
+    .typing-title {
+        font-size: 1.75rem;
+    }
+
+    .details p,
+    .about p {
+        font-size: 1rem;
+    }
+}
+
 .about {
     width: 55%;
     padding: 2rem;
@@ -65,13 +139,24 @@ main {
 
 .image {
     width: 40%;
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(191, 219, 254, 0.35);
+    border-radius: 1rem;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(167, 139, 250, 0.22));
 }
 
 .image img {
-    width: 100%;
-    height: auto;
-    border-radius: 1rem;
-    object-fit: cover;
+    display: none;
+}
+
+.image::before {
+    content: "AC";
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: white;
 }
 
 

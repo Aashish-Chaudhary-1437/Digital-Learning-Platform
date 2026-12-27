@@ -19,7 +19,8 @@ body::before {
 }
 
  main{
-    height: 100vh;
+     height: auto;
+     min-height: 100vh;
     width: 100%;
     display: flex;
     justify-content: center;
@@ -27,6 +28,47 @@ body::before {
 
     border: 1px solid white;
     border-radius: 1rem;
+}
+
+@media (max-width: 768px) {
+    main {
+        min-height: calc(100vh - 90px);
+        padding: 16px 0;
+    }
+
+    .container,
+    .subject {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .container {
+        min-height: auto;
+        padding: 14px;
+    }
+
+    .subject {
+        padding: 12px;
+    }
+
+    .subject ul {
+        padding-left: 0;
+        margin-bottom: 24px;
+    }
+
+    .subject li {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 8px;
+        max-width: none;
+    }
+
+    .subject li p,
+    .subject li a {
+        width: 100%;
+        min-height: 42px;
+        font-size: 0.95rem;
+    }
 }
 
 .container {
