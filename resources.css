@@ -250,5 +250,147 @@ main {
     border-radius: 1rem;
 
     padding-bottom: 25px;
+
+}
+
+main {
+    width: min(1180px, calc(100% - 32px)) !important;
+    min-height: 0 !important;
+    height: auto !important;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(18px, 3vw, 36px);
+    padding: clamp(18px, 3vw, 36px);
+}
+
+body > main {
+    min-height: 0 !important;
+}
+
+.left-part,
+.right-part {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    padding: 0;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+.note-container,
+.QB-conatiner {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    gap: 14px;
+}
+
+.upper {
+    width: 100%;
+    height: auto;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.upper h2 {
+    padding: 8px 14px;
+    border: 1px solid rgba(125, 211, 252, 0.6);
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.76);
+    color: #e0f2fe;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    text-decoration: none;
+}
+
+.lower {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 10px;
+    padding: clamp(14px, 2vw, 22px);
+    border: 1px solid rgba(125, 211, 252, 0.42);
+    border-radius: 20px;
+    background: rgba(15, 23, 42, 0.64);
+    box-shadow: 0 14px 34px rgba(2, 6, 23, 0.32);
+}
+
+.lower:hover {
+    transform: none;
+    box-shadow: 0 14px 34px rgba(2, 6, 23, 0.32);
+}
+
+.semester {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    justify-content: stretch;
+}
+
+.semester p,
+.semester a {
+    min-width: 0;
+    min-height: 42px;
+    height: auto;
+    margin: 0;
+    padding: 10px 14px;
+    border: 1px solid rgba(191, 219, 254, 0.2);
+    border-radius: 10px;
+    background: rgba(56, 189, 248, 0.14);
+    color: #f8fafc;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.semester p {
+    width: 100%;
+    justify-content: center;
+}
+
+.semester a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(167, 139, 250, 0.18);
+    color: #ede9fe;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.semester:hover p,
+.semester:hover a {
+    transform: translateY(-1px);
+    border-color: rgba(125, 211, 252, 0.58);
+    background: rgba(56, 189, 248, 0.24);
+    color: white;
+}
+
+@media (max-width: 760px) {
+    main {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    main {
+        width: calc(100% - 12px) !important;
+        padding: 12px !important;
+    }
+
+    .semester {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 8px;
+    }
+
+    .semester p,
+    .semester a {
+        padding: 9px 8px;
+        font-size: 0.9rem;
+    }
 }
 

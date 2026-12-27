@@ -40,9 +40,9 @@ body::after {
 body::before {
     z-index: -2;
     background:
-        linear-gradient(135deg, rgba(15, 23, 42, 0.72), rgba(30, 41, 59, 0.48)),
+        linear-gradient(135deg, rgba(15, 23, 42, 0.32), rgba(30, 41, 59, 0.18)),
         url("./Images/background%20image.jpg") center 48% / cover no-repeat;
-    filter: saturate(0.9) brightness(0.82);
+    filter: saturate(1.08) brightness(0.98);
     transform: scale(1.02);
 }
 
@@ -121,7 +121,7 @@ main {
     margin: 0 auto;
     border: 1px solid var(--theme-border) !important;
     border-radius: 24px !important;
-    background: linear-gradient(135deg, rgba(15, 23, 42, 0.58), rgba(30, 41, 59, 0.42));
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.34), rgba(30, 41, 59, 0.24));
     box-shadow: var(--theme-shadow);
     backdrop-filter: blur(12px);
 }
@@ -201,7 +201,7 @@ main {
         width: 100% !important;
     }
 
-    .container:has(.btn) {
+    .content-wrapper > .container {
         height: auto !important;
         min-height: 220px;
         flex-direction: column;
